@@ -166,6 +166,11 @@ body {
     box-shadow: 0 6px 12px rgba(0,0,0,0.2);
 }
 
+.bottom-back {
+    display: flex;
+    justify-content: center;
+}
+
 .about-page {
     padding: 120px 40px 60px;
     padding-top: 100px;
